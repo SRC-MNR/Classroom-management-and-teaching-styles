@@ -1,0 +1,1589 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ತರಗತಿ ನಿರ್ವಹಣೆ ಮತ್ತು ಬೋಧನಾ ಶೈಲಿಗಳು</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@500;600;700;800&family=Noto+Sans+Kannada:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --paper:#fbf6ec;
+  --ink:#2b2418;
+  --ink-soft:#5b5142;
+  --rule:#d9cdb0;
+  --gold:#a97a2b;
+  --gold-deep:#8a5f1c;
+
+  --classroom:#3a4a8c;
+  --positive:#2e6b5e;
+  --discipline:#8c3a2b;
+  --group:#76529a;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  background:var(--paper);
+  background-image:
+    radial-gradient(
+      circle at 1px 1px,
+      rgba(169,122,43,.07) 1px,
+      transparent 0
+    );
+  background-size:22px 22px;
+  color:var(--ink);
+  font-family:'Noto Sans Kannada',sans-serif;
+  line-height:1.75;
+  padding-bottom:60px;
+}
+
+/* HEADER */
+
+header.masthead{
+  text-align:center;
+  padding:44px 20px 30px;
+  border-bottom:3px double var(--gold);
+  background:linear-gradient(
+    180deg,
+    rgba(169,122,43,.06),
+    transparent
+  );
+}
+
+.eyebrow{
+  letter-spacing:.08em;
+  font-size:13px;
+  color:var(--gold-deep);
+  font-weight:600;
+}
+
+header.masthead h1{
+  font-family:'Baloo Tamma 2',sans-serif;
+  font-size:clamp(27px,4.5vw,44px);
+  margin:10px 0 8px;
+  font-weight:800;
+}
+
+header.masthead p{
+  color:var(--ink-soft);
+  font-size:16px;
+  max-width:750px;
+  margin:auto;
+}
+
+/* TOC */
+
+nav.toc{
+  margin:34px auto;
+  background:#fff9ee;
+  border:1px solid var(--rule);
+  border-radius:10px;
+  padding:20px 24px;
+  max-width:900px;
+}
+
+nav.toc h2{
+  font-family:'Baloo Tamma 2',sans-serif;
+  font-size:17px;
+  margin:0 0 12px;
+  color:var(--gold-deep);
+}
+
+nav.toc ol{
+  columns:2;
+  gap:25px;
+  margin:0;
+  padding-left:22px;
+  font-size:14.5px;
+}
+
+nav.toc li{
+  margin-bottom:6px;
+}
+
+nav.toc a{
+  color:var(--ink);
+  text-decoration:none;
+  border-bottom:1px dotted var(--rule);
+}
+
+/* SECTION */
+
+section{
+  max-width:900px;
+  margin:0 auto 46px;
+  padding:0 20px;
+}
+
+.sec-head{
+  display:flex;
+  align-items:baseline;
+  gap:14px;
+  margin-bottom:6px;
+  border-bottom:2px solid var(--rule);
+  padding-bottom:10px;
+}
+
+.sec-head .num{
+  font-family:'Baloo Tamma 2',sans-serif;
+  font-size:34px;
+  font-weight:800;
+  color:var(--gold);
+  opacity:.55;
+}
+
+.sec-head h2{
+  font-family:'Baloo Tamma 2',sans-serif;
+  font-size:24px;
+  margin:0;
+}
+
+.sec-sub{
+  color:var(--ink-soft);
+  font-size:14px;
+  margin:8px 0 18px;
+  font-style:italic;
+}
+
+/* CALLOUT */
+
+.callout{
+  background:#fff9ee;
+  border-left:4px solid var(--gold);
+  padding:12px 16px;
+  border-radius:0 8px 8px 0;
+  margin:14px 0;
+  font-size:15px;
+}
+
+.callout b{
+  color:var(--gold-deep);
+}
+
+/* THEORY CARDS */
+
+.theory-block{
+  border:1px solid var(--rule);
+  border-radius:12px;
+  padding:22px 24px;
+  margin:22px 0;
+  background:#fffdf8;
+}
+
+.theory-block.classroom{
+  border-top:5px solid var(--classroom);
+}
+
+.theory-block.positive{
+  border-top:5px solid var(--positive);
+}
+
+.theory-block.discipline{
+  border-top:5px solid var(--discipline);
+}
+
+.theory-block.group{
+  border-top:5px solid var(--group);
+}
+
+.theory-block h3{
+  font-family:'Baloo Tamma 2',sans-serif;
+  font-size:20px;
+  margin:0 0 4px;
+}
+
+.classroom h3{
+  color:var(--classroom);
+}
+
+.positive h3{
+  color:var(--positive);
+}
+
+.discipline h3{
+  color:var(--discipline);
+}
+
+.group h3{
+  color:var(--group);
+}
+
+.who{
+  font-size:13.5px;
+  color:var(--ink-soft);
+  margin-bottom:14px;
+}
+
+/* EXAMPLE */
+
+.exp-box{
+  background:#fffaf0;
+  border:1px dashed var(--gold);
+  border-radius:8px;
+  padding:12px 14px;
+  margin:10px 0;
+  font-size:14px;
+}
+
+.exp-box b{
+  color:var(--gold-deep);
+}
+
+/* TABLE */
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin:16px 0;
+  font-size:14.5px;
+  background:#fffdf7;
+}
+
+table caption{
+  text-align:left;
+  font-weight:600;
+  color:var(--ink-soft);
+  margin-bottom:6px;
+  font-size:13.5px;
+}
+
+th,td{
+  border:1px solid var(--rule);
+  padding:10px 12px;
+  text-align:left;
+  vertical-align:top;
+}
+
+th{
+  background:#f1e6cf;
+  font-weight:700;
+}
+
+tr:nth-child(even) td{
+  background:#faf4e6;
+}
+
+/* KEY TERMS */
+
+.key-terms{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:14px;
+}
+
+.key-terms span{
+  background:#f1e6cf;
+  border:1px solid var(--rule);
+  padding:4px 12px;
+  border-radius:20px;
+  font-size:13px;
+}
+
+/* MCQ */
+
+.mcq{
+  background:#fffdf8;
+  border:1px solid var(--rule);
+  border-radius:10px;
+  padding:16px 18px;
+  margin:14px 0;
+}
+
+.mcq p.q{
+  font-weight:600;
+  margin:0 0 8px;
+}
+
+.mcq ol{
+  list-style:upper-alpha;
+  margin:0 0 10px;
+  padding-left:22px;
+  font-size:14.5px;
+}
+
+.mcq ol li{
+  margin-bottom:4px;
+}
+
+details.ans{
+  font-size:13.5px;
+}
+
+details.ans summary{
+  cursor:pointer;
+  color:var(--gold-deep);
+  font-weight:600;
+  width:fit-content;
+}
+
+details.ans .ans-body{
+  margin-top:8px;
+  background:#eef6ee;
+  border:1px solid #bfd9bf;
+  padding:10px 12px;
+  border-radius:6px;
+  color:#245c24;
+}
+
+/* FOOTER */
+
+footer{
+  text-align:center;
+  color:var(--ink-soft);
+  font-size:13px;
+  margin-top:40px;
+  padding-top:18px;
+  border-top:1px solid var(--rule);
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+  nav.toc ol{
+    columns:1;
+  }
+
+  .sec-head{
+    gap:9px;
+  }
+
+  .sec-head .num{
+    font-size:28px;
+  }
+
+  .sec-head h2{
+    font-size:21px;
+  }
+
+  .theory-block{
+    padding:18px 16px;
+  }
+
+  table{
+    font-size:13px;
+  }
+
+  th,td{
+    padding:8px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="masthead">
+
+  <div class="eyebrow">
+    ಸ್ಪರ್ಧಾತ್ಮಕ ಪರೀಕ್ಷಾ ಅಧ್ಯಯನ ಸಾಮಗ್ರಿ · ಶಿಕ್ಷಣ ಮನೋವಿಜ್ಞಾನ
+  </div>
+
+  <h1>
+    ತರಗತಿ ನಿರ್ವಹಣೆ ಮತ್ತು ಬೋಧನಾ ಶೈಲಿಗಳು
+  </h1>
+
+  <p>
+    Classroom Management and Pedagogy —
+    ಧನಾತ್ಮಕ ಬಲವರ್ಧನೆ, ತರಗತಿ ಶಿಸ್ತು ಮತ್ತು
+    ಗುಂಪು ಚಟುವಟಿಕೆಗಳ ಸಂಘಟನೆ
+  </p>
+
+</header>
+
+
+<!-- TOC -->
+
+<nav class="toc">
+
+  <h2>ಪರಿವಿಡಿ</h2>
+
+  <ol>
+
+    <li>
+      <a href="#section1">
+        ತರಗತಿ ನಿರ್ವಹಣೆ — ಅರ್ಥ ಮತ್ತು ಮಹತ್ವ
+      </a>
+    </li>
+
+    <li>
+      <a href="#section2">
+        ಧನಾತ್ಮಕ ಬಲವರ್ಧನೆ
+      </a>
+    </li>
+
+    <li>
+      <a href="#section3">
+        ವಿದ್ಯಾರ್ಥಿಗಳ ನಡವಳಿಕೆಯ ಧನಾತ್ಮಕ ನಿರ್ವಹಣೆ
+      </a>
+    </li>
+
+    <li>
+      <a href="#section4">
+        ತರಗತಿಯಲ್ಲಿ ಶಿಸ್ತು
+      </a>
+    </li>
+
+    <li>
+      <a href="#section5">
+        ಪರಿಣಾಮಕಾರಿ ಬೋಧನಾ ಶೈಲಿಗಳು
+      </a>
+    </li>
+
+    <li>
+      <a href="#section6">
+        ಗುಂಪು ಚಟುವಟಿಕೆಗಳ ಸಂಘಟನೆ
+      </a>
+    </li>
+
+    <li>
+      <a href="#section7">
+        ಶಿಕ್ಷಕರ ಪಾತ್ರ
+      </a>
+    </li>
+
+    <li>
+      <a href="#section8">
+        ಪರೀಕ್ಷೆಗೆ ಮುಖ್ಯ ಅಂಶಗಳು
+      </a>
+    </li>
+
+    <li>
+      <a href="#section9">
+        ಬಹು ಆಯ್ಕೆ ರಸಪ್ರಶ್ನೆ — 30
+      </a>
+    </li>
+
+  </ol>
+
+</nav>
+
+
+<!-- SECTION 1 -->
+
+<section id="section1">
+
+  <div class="sec-head">
+    <span class="num">01</span>
+    <h2>ತರಗತಿ ನಿರ್ವಹಣೆ — ಅರ್ಥ ಮತ್ತು ಮಹತ್ವ</h2>
+  </div>
+
+  <p class="sec-sub">
+    Classroom Management — Meaning and Importance
+  </p>
+
+  <p>
+    <b>ತರಗತಿ ನಿರ್ವಹಣೆ</b> ಎಂದರೆ ವಿದ್ಯಾರ್ಥಿಗಳ
+    ಕಲಿಕೆಗೆ ಅನುಕೂಲವಾಗುವ ರೀತಿಯಲ್ಲಿ ತರಗತಿಯ
+    ವಾತಾವರಣ, ಸಮಯ, ಚಟುವಟಿಕೆಗಳು, ನಿಯಮಗಳು
+    ಮತ್ತು ವಿದ್ಯಾರ್ಥಿಗಳ ನಡವಳಿಕೆಯನ್ನು
+    ವ್ಯವಸ್ಥಿತವಾಗಿ ನಿರ್ವಹಿಸುವ ಪ್ರಕ್ರಿಯೆ.
+  </p>
+
+  <div class="callout">
+
+    <b>ಮುಖ್ಯ ಉದ್ದೇಶ:</b>
+    ವಿದ್ಯಾರ್ಥಿಗಳು ಸುರಕ್ಷಿತ, ಗೌರವಯುತ ಮತ್ತು
+    ಕಲಿಕೆಗೆ ಅನುಕೂಲಕರವಾದ ವಾತಾವರಣದಲ್ಲಿ
+    ಸಕ್ರಿಯವಾಗಿ ಭಾಗವಹಿಸುವಂತೆ ಮಾಡುವುದು.
+
+  </div>
+
+  <p><b>ಪರಿಣಾಮಕಾರಿ ತರಗತಿ ನಿರ್ವಹಣೆಯ ಅಂಶಗಳು:</b></p>
+
+  <ul>
+
+    <li>ಸ್ಪಷ್ಟವಾದ ತರಗತಿ ನಿಯಮಗಳು</li>
+
+    <li>ನಿಯಮಗಳ ಸ್ಥಿರ ಮತ್ತು ನ್ಯಾಯಯುತ ಅನುಷ್ಠಾನ</li>
+
+    <li>ಸಮಯದ ಪರಿಣಾಮಕಾರಿ ಬಳಕೆ</li>
+
+    <li>ವಿದ್ಯಾರ್ಥಿಗಳ ಸಕ್ರಿಯ ಭಾಗವಹಿಸುವಿಕೆ</li>
+
+    <li>ಶಿಕ್ಷಕ–ವಿದ್ಯಾರ್ಥಿಗಳ ಉತ್ತಮ ಸಂವಹನ</li>
+
+    <li>ಧನಾತ್ಮಕ ಕಲಿಕಾ ವಾತಾವರಣ</li>
+
+  </ul>
+
+</section>
+
+
+<!-- SECTION 2 -->
+
+<section id="section2">
+
+  <div class="sec-head">
+    <span class="num">02</span>
+    <h2>ಧನಾತ್ಮಕ ಬಲವರ್ಧನೆ</h2>
+  </div>
+
+  <p class="sec-sub">
+    Positive Reinforcement
+  </p>
+
+  <div class="theory-block positive">
+
+    <h3>Positive Reinforcement</h3>
+
+    <div class="who">
+      ಧನಾತ್ಮಕ ಬಲವರ್ಧನೆ
+    </div>
+
+    <p>
+      ಅಪೇಕ್ಷಿತ ನಡವಳಿಕೆ ಅಥವಾ ಕಾರ್ಯ
+      ಸಂಭವಿಸಿದ ನಂತರ ಅದನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವ
+      ಪರಿಣಾಮವನ್ನು <b>ಧನಾತ್ಮಕ ಬಲವರ್ಧನೆ</b>
+      ಎಂದು ಕರೆಯಬಹುದು.
+    </p>
+
+    <div class="exp-box">
+
+      <b>ಉದಾಹರಣೆ:</b>
+      ವಿದ್ಯಾರ್ಥಿಯು ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ
+      ಕಾರ್ಯ ಪೂರ್ಣಗೊಳಿಸಿದಾಗ ಶಿಕ್ಷಕರು
+      ನಿರ್ದಿಷ್ಟ ಮತ್ತು ಪ್ರಾಮಾಣಿಕ ಪ್ರಶಂಸೆ
+      ನೀಡುವುದು.
+
+    </div>
+
+  </div>
+
+  <p>
+    ಧನಾತ್ಮಕ ಬಲವರ್ಧನೆಯ ಉದ್ದೇಶವು ವಿದ್ಯಾರ್ಥಿಯಲ್ಲಿ
+    ಅಪೇಕ್ಷಿತ ನಡವಳಿಕೆಯನ್ನು ಮುಂದುವರಿಸಲು
+    ಉತ್ತೇಜನ ನೀಡುವುದು.
+  </p>
+
+  <table>
+
+    <caption>
+      ಧನಾತ್ಮಕ ಬಲವರ್ಧನೆಯ ಕೆಲವು ಉದಾಹರಣೆಗಳು
+    </caption>
+
+    <tr>
+      <th>ವಿದ್ಯಾರ್ಥಿಯ ನಡವಳಿಕೆ</th>
+      <th>ಶಿಕ್ಷಕರ ಪ್ರತಿಕ್ರಿಯೆ</th>
+    </tr>
+
+    <tr>
+      <td>
+        ಚರ್ಚೆಯಲ್ಲಿ ಸಕ್ರಿಯವಾಗಿ ಭಾಗವಹಿಸುವುದು
+      </td>
+
+      <td>
+        ನಿರ್ದಿಷ್ಟವಾಗಿ ಪ್ರಶಂಸಿಸುವುದು
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ಕೆಲಸವನ್ನು ಸಮಯಕ್ಕೆ ಪೂರ್ಣಗೊಳಿಸುವುದು
+      </td>
+
+      <td>
+        ಸಕಾರಾತ್ಮಕ ಪ್ರತಿಕ್ರಿಯೆ ನೀಡುವುದು
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ಸಹಪಾಠಿಗೆ ಸಹಾಯ ಮಾಡುವುದು
+      </td>
+
+      <td>
+        ಸಹಕಾರದ ನಡವಳಿಕೆಯನ್ನು ಗುರುತಿಸುವುದು
+      </td>
+    </tr>
+
+  </table>
+
+</section>
+
+
+<!-- SECTION 3 -->
+
+<section id="section3">
+
+  <div class="sec-head">
+    <span class="num">03</span>
+    <h2>ವಿದ್ಯಾರ್ಥಿಗಳ ನಡವಳಿಕೆಯ ಧನಾತ್ಮಕ ನಿರ್ವಹಣೆ</h2>
+  </div>
+
+  <p class="sec-sub">
+    Positive Behaviour Management
+  </p>
+
+  <div class="theory-block classroom">
+
+    <h3>ಧನಾತ್ಮಕ ವಿಧಾನಗಳು</h3>
+
+    <ul>
+
+      <li>
+        ತರಗತಿಯ ನಿಯಮಗಳನ್ನು ಆರಂಭದಲ್ಲೇ
+        ಸ್ಪಷ್ಟವಾಗಿ ತಿಳಿಸುವುದು.
+      </li>
+
+      <li>
+        ನಿಯಮಗಳನ್ನು ಎಲ್ಲ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೂ
+        ನ್ಯಾಯಯುತವಾಗಿ ಅನ್ವಯಿಸುವುದು.
+      </li>
+
+      <li>
+        ಅಪೇಕ್ಷಿತ ನಡವಳಿಕೆಯನ್ನು ಗುರುತಿಸಿ
+        ಪ್ರೋತ್ಸಾಹಿಸುವುದು.
+      </li>
+
+      <li>
+        ಸಮಸ್ಯಾತ್ಮಕ ನಡವಳಿಕೆಗೆ ಕಾರಣವನ್ನು
+        ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಪ್ರಯತ್ನಿಸುವುದು.
+      </li>
+
+      <li>
+        ವಿದ್ಯಾರ್ಥಿಯನ್ನು ಅವಮಾನಿಸುವ ಬದಲು
+        ನಡವಳಿಕೆಯ ಬಗ್ಗೆ ಸೂಕ್ತವಾಗಿ ಮಾತನಾಡುವುದು.
+      </li>
+
+      <li>
+        ಉತ್ತಮ ಶಿಕ್ಷಕ–ವಿದ್ಯಾರ್ಥಿ ಸಂಬಂಧ
+        ಬೆಳೆಸುವುದು.
+      </li>
+
+    </ul>
+
+  </div>
+
+  <div class="callout">
+
+    <b>ಗಮನಿಸಿ:</b>
+    ಧನಾತ್ಮಕ ನಡವಳಿಕೆ ನಿರ್ವಹಣೆಯ ಕೇಂದ್ರಬಿಂದು
+    ಕೇವಲ ಶಿಕ್ಷೆ ನೀಡುವುದಲ್ಲ; ಅಪೇಕ್ಷಿತ
+    ನಡವಳಿಕೆಯನ್ನು ಕಲಿಸಿ, ಸ್ಪಷ್ಟ ನಿರೀಕ್ಷೆಗಳನ್ನು
+    ರೂಪಿಸಿ ಮತ್ತು ಸೂಕ್ತ ಪ್ರತಿಕ್ರಿಯೆ ನೀಡುವುದು.
+
+  </div>
+
+</section>
+
+
+<!-- SECTION 4 -->
+
+<section id="section4">
+
+  <div class="sec-head">
+    <span class="num">04</span>
+    <h2>ತರಗತಿಯಲ್ಲಿ ಶಿಸ್ತು</h2>
+  </div>
+
+  <p class="sec-sub">
+    Discipline in Classroom
+  </p>
+
+  <div class="theory-block discipline">
+
+    <h3>ಶಿಸ್ತಿನ ಅರ್ಥ</h3>
+
+    <p>
+      ತರಗತಿಯಲ್ಲಿ ಕಲಿಕೆಗೆ ಅಗತ್ಯವಾದ ನಿಯಮಗಳು,
+      ಜವಾಬ್ದಾರಿಗಳು ಮತ್ತು ಸೂಕ್ತ ನಡವಳಿಕೆಗಳನ್ನು
+      ಪಾಲಿಸುವ ವ್ಯವಸ್ಥೆಯನ್ನು ಶಿಸ್ತು ಎಂದು
+      ಅರ್ಥಮಾಡಿಕೊಳ್ಳಬಹುದು.
+    </p>
+
+  </div>
+
+  <table>
+
+    <caption>
+      ಪರಿಣಾಮಕಾರಿ ತರಗತಿ ಶಿಸ್ತಿನ ಅಂಶಗಳು
+    </caption>
+
+    <tr>
+      <th>ಅಂಶ</th>
+      <th>ವಿವರಣೆ</th>
+    </tr>
+
+    <tr>
+      <td><b>ಸ್ಪಷ್ಟ ನಿಯಮಗಳು</b></td>
+      <td>
+        ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಯಾವ ನಡವಳಿಕೆ
+        ನಿರೀಕ್ಷಿಸಲಾಗಿದೆ ಎಂಬುದು ತಿಳಿದಿರಬೇಕು.
+      </td>
+    </tr>
+
+    <tr>
+      <td><b>ಸ್ಥಿರತೆ</b></td>
+      <td>
+        ನಿಯಮಗಳನ್ನು ಸಾಧ್ಯವಾದಷ್ಟು
+        ಸ್ಥಿರವಾಗಿ ಅನ್ವಯಿಸಬೇಕು.
+      </td>
+    </tr>
+
+    <tr>
+      <td><b>ನ್ಯಾಯಯುತತೆ</b></td>
+      <td>
+        ವಿದ್ಯಾರ್ಥಿಗಳೊಂದಿಗೆ ಗೌರವಯುತ ಮತ್ತು
+        ನ್ಯಾಯಯುತವಾಗಿ ವರ್ತಿಸಬೇಕು.
+      </td>
+    </tr>
+
+    <tr>
+      <td><b>ಸಂವಹನ</b></td>
+      <td>
+        ಸಮಸ್ಯೆ ಉಂಟಾದಾಗ ಸೂಕ್ತ ಸಂವಹನದ ಮೂಲಕ
+        ಪರಿಹಾರ ಕಂಡುಕೊಳ್ಳಬೇಕು.
+      </td>
+    </tr>
+
+  </table>
+
+</section>
+
+
+<!-- SECTION 5 -->
+
+<section id="section5">
+
+  <div class="sec-head">
+    <span class="num">05</span>
+    <h2>ಪರಿಣಾಮಕಾರಿ ಬೋಧನಾ ಶೈಲಿಗಳು</h2>
+  </div>
+
+  <p class="sec-sub">
+    Teaching Styles and Pedagogy
+  </p>
+
+  <div class="theory-block classroom">
+
+    <h3>ಬೋಧನಾ ವಿಧಾನದಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಯ ಪಾತ್ರ</h3>
+
+    <p>
+      ಪರಿಣಾಮಕಾರಿ ಬೋಧನೆಯಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಗಳು
+      ಕೇವಲ ಮಾಹಿತಿಯನ್ನು ಸ್ವೀಕರಿಸುವವರಾಗಿರದೆ,
+      ಪ್ರಶ್ನಿಸುವ, ಚರ್ಚಿಸುವ, ಅನ್ವೇಷಿಸುವ ಮತ್ತು
+      ಚಟುವಟಿಕೆಗಳಲ್ಲಿ ಭಾಗವಹಿಸುವ ಕಲಿಕಾರ್ಥಿಗಳಾಗಿರುತ್ತಾರೆ.
+    </p>
+
+  </div>
+
+  <table>
+
+    <tr>
+      <th>ವಿಧಾನ</th>
+      <th>ಮುಖ್ಯ ಲಕ್ಷಣ</th>
+    </tr>
+
+    <tr>
+      <td>
+        <b>ಉಪನ್ಯಾಸ / ವಿವರಣಾ ವಿಧಾನ</b>
+      </td>
+      <td>
+        ಶಿಕ್ಷಕರು ವಿಷಯವನ್ನು ಕ್ರಮಬದ್ಧವಾಗಿ
+        ವಿವರಿಸುತ್ತಾರೆ.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        <b>ಚರ್ಚಾ ವಿಧಾನ</b>
+      </td>
+      <td>
+        ವಿದ್ಯಾರ್ಥಿಗಳು ಅಭಿಪ್ರಾಯ ಹಂಚಿಕೊಂಡು
+        ವಿಷಯವನ್ನು ಚರ್ಚಿಸುತ್ತಾರೆ.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        <b>ಚಟುವಟಿಕೆ ಆಧಾರಿತ ಕಲಿಕೆ</b>
+      </td>
+      <td>
+        ಕಾರ್ಯ ಮತ್ತು ಅನುಭವದ ಮೂಲಕ
+        ಕಲಿಕೆಗೆ ಅವಕಾಶ.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        <b>ಸಹಕಾರಿ ಕಲಿಕೆ</b>
+      </td>
+      <td>
+        ವಿದ್ಯಾರ್ಥಿಗಳು ಸಣ್ಣ ಗುಂಪುಗಳಲ್ಲಿ
+        ಪರಸ್ಪರ ಸಹಕರಿಸಿ ಕಲಿಯುತ್ತಾರೆ.
+      </td>
+    </tr>
+
+  </table>
+
+</section>
+
+
+<!-- SECTION 6 -->
+
+<section id="section6">
+
+  <div class="sec-head">
+    <span class="num">06</span>
+    <h2>ಗುಂಪು ಚಟುವಟಿಕೆಗಳ ಸಂಘಟನೆ</h2>
+  </div>
+
+  <p class="sec-sub">
+    Organization of Group Activities
+  </p>
+
+  <div class="theory-block group">
+
+    <h3>ಗುಂಪು ಚಟುವಟಿಕೆ ಎಂದರೆ</h3>
+
+    <p>
+      ವಿದ್ಯಾರ್ಥಿಗಳು ಸಣ್ಣ ಗುಂಪುಗಳಾಗಿ ಸೇರಿ
+      ಸಾಮಾನ್ಯ ಕಲಿಕಾ ಗುರಿಯನ್ನು ಸಾಧಿಸಲು
+      ಒಟ್ಟಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ಚಟುವಟಿಕೆಯನ್ನು
+      ಗುಂಪು ಚಟುವಟಿಕೆ ಎಂದು ಕರೆಯಬಹುದು.
+    </p>
+
+  </div>
+
+  <p><b>ಗುಂಪು ಚಟುವಟಿಕೆಯನ್ನು ಸಂಘಟಿಸುವ ಹಂತಗಳು:</b></p>
+
+  <ol>
+
+    <li>
+      ಚಟುವಟಿಕೆಯ ಕಲಿಕಾ ಗುರಿಯನ್ನು ಸ್ಪಷ್ಟಪಡಿಸುವುದು.
+    </li>
+
+    <li>
+      ಸೂಕ್ತ ಸಂಖ್ಯೆಯ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು
+      ಗುಂಪುಗಳಾಗಿ ವಿಂಗಡಿಸುವುದು.
+    </li>
+
+    <li>
+      ಅಗತ್ಯವಿದ್ದರೆ ಗುಂಪಿನ ಸದಸ್ಯರಿಗೆ
+      ಪಾತ್ರಗಳನ್ನು ಹಂಚಿಕೆ ಮಾಡುವುದು.
+    </li>
+
+    <li>
+      ಚಟುವಟಿಕೆಯ ನಿಯಮ ಮತ್ತು ಸಮಯವನ್ನು
+      ಸ್ಪಷ್ಟವಾಗಿ ತಿಳಿಸುವುದು.
+    </li>
+
+    <li>
+      ವಿದ್ಯಾರ್ಥಿಗಳ ಕೆಲಸವನ್ನು ಗಮನಿಸಿ
+      ಅಗತ್ಯವಿದ್ದಾಗ ಮಾರ್ಗದರ್ಶನ ನೀಡುವುದು.
+    </li>
+
+    <li>
+      ಚಟುವಟಿಕೆಯ ನಂತರ ಫಲಿತಾಂಶ ಅಥವಾ
+      ಕಲಿಕೆಯನ್ನು ಪರಿಶೀಲಿಸುವುದು.
+    </li>
+
+  </ol>
+
+  <div class="exp-box">
+
+    <b>ಉದಾಹರಣೆ:</b>
+    ಒಂದು ವಿಷಯದ ಕುರಿತು ಗುಂಪು ಚರ್ಚೆ ನಡೆಸಿ,
+    ಪ್ರತಿ ಗುಂಪು ತನ್ನ ನಿರ್ಣಯಗಳನ್ನು ತರಗತಿಯ
+    ಮುಂದೆ ಮಂಡಿಸಬಹುದು.
+
+  </div>
+
+  <table>
+
+    <caption>
+      ಗುಂಪು ಸದಸ್ಯರ ಪಾತ್ರಗಳ ಉದಾಹರಣೆ
+    </caption>
+
+    <tr>
+      <th>ಪಾತ್ರ</th>
+      <th>ಜವಾಬ್ದಾರಿ</th>
+    </tr>
+
+    <tr>
+      <td>ಗುಂಪಿನ ಸಂಯೋಜಕ</td>
+      <td>ಚಟುವಟಿಕೆಯನ್ನು ಸಮನ್ವಯಗೊಳಿಸುವುದು.</td>
+    </tr>
+
+    <tr>
+      <td>ಲೇಖಕ</td>
+      <td>ಮುಖ್ಯ ಅಂಶಗಳನ್ನು ದಾಖಲಿಸುವುದು.</td>
+    </tr>
+
+    <tr>
+      <td>ಪ್ರಸ್ತುತಪಡಿಸುವವರು</td>
+      <td>ಗುಂಪಿನ ಫಲಿತಾಂಶವನ್ನು ಮಂಡಿಸುವುದು.</td>
+    </tr>
+
+    <tr>
+      <td>ಸಮಯ ಪಾಲಕ</td>
+      <td>ನಿಗದಿತ ಸಮಯವನ್ನು ಗಮನಿಸುವುದು.</td>
+    </tr>
+
+  </table>
+
+</section>
+
+
+<!-- SECTION 7 -->
+
+<section id="section7">
+
+  <div class="sec-head">
+    <span class="num">07</span>
+    <h2>ಶಿಕ್ಷಕರ ಪಾತ್ರ</h2>
+  </div>
+
+  <p class="sec-sub">
+    Role of Teacher in Classroom Management
+  </p>
+
+  <div class="theory-block classroom">
+
+    <h3>ಪರಿಣಾಮಕಾರಿ ಶಿಕ್ಷಕರ ಪ್ರಮುಖ ಜವಾಬ್ದಾರಿಗಳು</h3>
+
+    <ul>
+
+      <li>
+        ಸ್ಪಷ್ಟವಾದ ನಿರೀಕ್ಷೆ ಮತ್ತು ನಿಯಮಗಳನ್ನು
+        ರೂಪಿಸುವುದು.
+      </li>
+
+      <li>
+        ವಿದ್ಯಾರ್ಥಿಗಳೊಂದಿಗೆ ಗೌರವಯುತವಾಗಿ
+        ಸಂವಹನ ನಡೆಸುವುದು.
+      </li>
+
+      <li>
+        ಧನಾತ್ಮಕ ನಡವಳಿಕೆಯನ್ನು ಗುರುತಿಸುವುದು.
+      </li>
+
+      <li>
+        ಗುಂಪು ಚಟುವಟಿಕೆಗಳಿಗೆ ಸೂಕ್ತ
+        ಮಾರ್ಗದರ್ಶನ ನೀಡುವುದು.
+      </li>
+
+      <li>
+        ತರಗತಿಯ ಸಮಯವನ್ನು ಪರಿಣಾಮಕಾರಿಯಾಗಿ
+        ಬಳಸುವುದು.
+      </li>
+
+      <li>
+        ವಿದ್ಯಾರ್ಥಿಗಳ ವೈಯಕ್ತಿಕ ವ್ಯತ್ಯಾಸಗಳನ್ನು
+        ಪರಿಗಣಿಸುವುದು.
+      </li>
+
+      <li>
+        ಕಲಿಕೆಗೆ ಸುರಕ್ಷಿತ ಮತ್ತು ಗೌರವಯುತ
+        ವಾತಾವರಣ ನಿರ್ಮಿಸುವುದು.
+      </li>
+
+    </ul>
+
+  </div>
+
+</section>
+
+
+<!-- SECTION 8 -->
+
+<section id="section8">
+
+  <div class="sec-head">
+    <span class="num">08</span>
+    <h2>ಪರೀಕ್ಷೆಗೆ ಮುಖ್ಯ ಅಂಶಗಳು</h2>
+  </div>
+
+  <div class="theory-block positive">
+
+    <h3>Quick Revision</h3>
+
+    <ul>
+
+      <li>
+        <b>Classroom Management</b> —
+        ಕಲಿಕೆಗೆ ಅನುಕೂಲಕರವಾದ ರೀತಿಯಲ್ಲಿ
+        ತರಗತಿಯನ್ನು ವ್ಯವಸ್ಥಿತವಾಗಿ ನಿರ್ವಹಿಸುವುದು.
+      </li>
+
+      <li>
+        <b>Positive Reinforcement</b> —
+        ಅಪೇಕ್ಷಿತ ನಡವಳಿಕೆಯನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು.
+      </li>
+
+      <li>
+        ಸ್ಪಷ್ಟ ನಿಯಮಗಳು ಮತ್ತು ನಿರೀಕ್ಷೆಗಳು
+        ಉತ್ತಮ ತರಗತಿ ನಿರ್ವಹಣೆಗೆ ಸಹಾಯಕ.
+      </li>
+
+      <li>
+        ನಿಯಮಗಳ ಅನುಷ್ಠಾನದಲ್ಲಿ ಸ್ಥಿರತೆ
+        ಮತ್ತು ನ್ಯಾಯಯುತತೆ ಮುಖ್ಯ.
+      </li>
+
+      <li>
+        ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಅವಮಾನಿಸುವ ಬದಲು
+        ಅವರ ನಡವಳಿಕೆಯನ್ನು ಸೂಕ್ತವಾಗಿ
+        ಮಾರ್ಗದರ್ಶನ ಮಾಡುವುದು ಉತ್ತಮ.
+      </li>
+
+      <li>
+        <b>Group Activity</b> —
+        ಸಾಮಾನ್ಯ ಕಲಿಕಾ ಗುರಿಗಾಗಿ ವಿದ್ಯಾರ್ಥಿಗಳು
+        ಗುಂಪಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುವುದು.
+      </li>
+
+      <li>
+        ಗುಂಪು ಚಟುವಟಿಕೆಯಲ್ಲಿ ಗುರಿ,
+        ಸಮಯ, ನಿಯಮಗಳು ಮತ್ತು ಪಾತ್ರಗಳನ್ನು
+        ಸ್ಪಷ್ಟಪಡಿಸುವುದು ಸಹಾಯಕ.
+      </li>
+
+      <li>
+        ಸಹಕಾರಿ ಕಲಿಕೆಯಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಗಳ
+        ಸಕ್ರಿಯ ಭಾಗವಹಿಸುವಿಕೆಗೆ ಮಹತ್ವವಿದೆ.
+      </li>
+
+      <li>
+        ಶಿಕ್ಷಕರು ಕೇವಲ ನಿಯಂತ್ರಕರಲ್ಲ;
+        ಅವರು ಮಾರ್ಗದರ್ಶಕ ಮತ್ತು ಕಲಿಕಾ
+        ವಾತಾವರಣದ ಸಂಘಟಕರಾಗಿಯೂ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಾರೆ.
+      </li>
+
+    </ul>
+
+  </div>
+
+  <div class="key-terms">
+
+    <span>Classroom Management</span>
+    <span>Positive Reinforcement</span>
+    <span>Discipline</span>
+    <span>Pedagogy</span>
+    <span>Group Activity</span>
+    <span>Cooperative Learning</span>
+    <span>Teacher Role</span>
+
+  </div>
+
+</section>
+
+
+<!-- SECTION 9 : MCQ -->
+
+<section id="section9">
+
+  <div class="sec-head">
+
+    <span class="num">09</span>
+
+    <h2>ಬಹು ಆಯ್ಕೆ ರಸಪ್ರಶ್ನೆ</h2>
+
+  </div>
+
+  <p style="text-align:center;color:var(--ink-soft);">
+    30 ಪ್ರಶ್ನೆಗಳು · ಉತ್ತರ ನೋಡಲು
+    <b>"ಉತ್ತರ ನೋಡಿ"</b> ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ
+  </p>
+
+  <div id="mcq-container"></div>
+
+</section>
+
+
+<footer>
+
+  ತರಗತಿ ನಿರ್ವಹಣೆ ಮತ್ತು ಬೋಧನಾ ಶೈಲಿಗಳು ·
+  ಶಿಕ್ಷಣ ಮನೋವಿಜ್ಞಾನ · ಸ್ಪರ್ಧಾತ್ಮಕ ಪರೀಕ್ಷಾ ಸಿದ್ಧತೆ
+
+</footer>
+
+
+<script>
+
+const questions = [
+
+{
+q:"ತರಗತಿ ನಿರ್ವಹಣೆ ಎಂದರೆ ಏನು?",
+o:[
+"ಕೇವಲ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶಿಕ್ಷೆ ನೀಡುವುದು",
+"ತರಗತಿಯ ಕಲಿಕಾ ವಾತಾವರಣ, ಸಮಯ, ಚಟುವಟಿಕೆ ಮತ್ತು ನಡವಳಿಕೆಯನ್ನು ವ್ಯವಸ್ಥಿತವಾಗಿ ನಿರ್ವಹಿಸುವುದು",
+"ಕೇವಲ ಹಾಜರಾತಿ ತೆಗೆದುಕೊಳ್ಳುವುದು",
+"ಕೇವಲ ಪಾಠವನ್ನು ಓದುವುದು"
+],
+a:1
+},
+
+{
+q:"ತರಗತಿ ನಿರ್ವಹಣೆಯ ಪ್ರಮುಖ ಉದ್ದೇಶ ಯಾವುದು?",
+o:[
+"ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಭಯಪಡಿಸುವುದು",
+"ಕಲಿಕೆಗೆ ಅನುಕೂಲಕರ ವಾತಾವರಣ ನಿರ್ಮಿಸುವುದು",
+"ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಮೌನವಾಗಿಡುವುದು",
+"ಕೇವಲ ಪರೀಕ್ಷೆ ನಡೆಸುವುದು"
+],
+a:1
+},
+
+{
+q:"Positive Reinforcement ಎಂದರೆ ಏನು?",
+o:[
+"ಅಪೇಕ್ಷಿತ ನಡವಳಿಕೆಯನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು",
+"ಪ್ರತಿ ತಪ್ಪಿಗೂ ಶಿಕ್ಷೆ ನೀಡುವುದು",
+"ವಿದ್ಯಾರ್ಥಿಯನ್ನು ನಿರ್ಲಕ್ಷಿಸುವುದು",
+"ತರಗತಿಯಿಂದ ಹೊರಗೆ ಕಳುಹಿಸುವುದು"
+],
+a:0
+},
+
+{
+q:"ವಿದ್ಯಾರ್ಥಿಯ ಉತ್ತಮ ನಡವಳಿಕೆಯನ್ನು ಗುರುತಿಸಿ ಪ್ರಶಂಸಿಸುವುದು ಯಾವುದಕ್ಕೆ ಉದಾಹರಣೆ?",
+o:[
+"ನಕಾರಾತ್ಮಕ ಬಲವರ್ಧನೆ",
+"ಧನಾತ್ಮಕ ಬಲವರ್ಧನೆ",
+"ಶಿಕ್ಷೆ",
+"ನಿರ್ಲಕ್ಷ್ಯ"
+],
+a:1
+},
+
+{
+q:"ಧನಾತ್ಮಕ ಬಲವರ್ಧನೆಯ ಮುಖ್ಯ ಉದ್ದೇಶ ಯಾವುದು?",
+o:[
+"ಅಪೇಕ್ಷಿತ ನಡವಳಿಕೆಯನ್ನು ಮುಂದುವರಿಸಲು ಪ್ರೋತ್ಸಾಹಿಸುವುದು",
+"ವಿದ್ಯಾರ್ಥಿಯನ್ನು ಭಯಪಡಿಸುವುದು",
+"ವಿದ್ಯಾರ್ಥಿಯನ್ನು ಅವಮಾನಿಸುವುದು",
+"ತರಗತಿ ಸಮಯವನ್ನು ಕಡಿಮೆ ಮಾಡುವುದು"
+],
+a:0
+},
+
+{
+q:"ಉತ್ತಮ ತರಗತಿ ನಿಯಮಗಳು ಹೇಗಿರಬೇಕು?",
+o:[
+"ಅಸ್ಪಷ್ಟ",
+"ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ತಿಳಿಯದಂತಿರಬೇಕು",
+"ಸ್ಪಷ್ಟ ಮತ್ತು ಅರ್ಥವಾಗುವಂತಿರಬೇಕು",
+"ಪ್ರತಿ ದಿನ ಬದಲಾಗಬೇಕು"
+],
+a:2
+},
+
+{
+q:"ತರಗತಿ ನಿಯಮಗಳ ಅನುಷ್ಠಾನದಲ್ಲಿ ಯಾವುದು ಮುಖ್ಯ?",
+o:[
+"ಸ್ಥಿರತೆ ಮತ್ತು ನ್ಯಾಯಯುತತೆ",
+"ಪಕ್ಷಪಾತ",
+"ಅನಿಶ್ಚಿತತೆ",
+"ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಅವಮಾನಿಸುವುದು"
+],
+a:0
+},
+
+{
+q:"ಶಿಸ್ತು ಎಂದರೆ ಏನು?",
+o:[
+"ಕೇವಲ ಶಿಕ್ಷೆ",
+"ಸೂಕ್ತ ನಿಯಮಗಳು ಮತ್ತು ನಡವಳಿಕೆಗಳನ್ನು ಪಾಲಿಸುವ ವ್ಯವಸ್ಥೆ",
+"ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಮೌನವಾಗಿಡುವುದು ಮಾತ್ರ",
+"ಕೇವಲ ಪರೀಕ್ಷೆ"
+],
+a:1
+},
+
+{
+q:"ತರಗತಿಯಲ್ಲಿ ಸಮಸ್ಯಾತ್ಮಕ ನಡವಳಿಕೆ ಕಂಡುಬಂದಾಗ ಶಿಕ್ಷಕರು ಮೊದಲು ಏನು ಮಾಡಲು ಪ್ರಯತ್ನಿಸಬೇಕು?",
+o:[
+"ವಿದ್ಯಾರ್ಥಿಯನ್ನು ಅವಮಾನಿಸಬೇಕು",
+"ನಡವಳಿಕೆಯ ಕಾರಣವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಪ್ರಯತ್ನಿಸಬೇಕು",
+"ತಕ್ಷಣ ತರಗತಿಯಿಂದ ಹೊರಗೆ ಕಳುಹಿಸಬೇಕು",
+"ಎಲ್ಲಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶಿಕ್ಷೆ ನೀಡಬೇಕು"
+],
+a:1
+},
+
+{
+q:"ಪರಿಣಾಮಕಾರಿ ಬೋಧನೆಯಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಯ ಪಾತ್ರ ಹೇಗಿರಬೇಕು?",
+o:[
+"ಕೇವಲ ಕೇಳುವವನು",
+"ಸಕ್ರಿಯವಾಗಿ ಭಾಗವಹಿಸುವ ಕಲಿಕಾರ್ಥಿ",
+"ಯಾವುದೇ ಪಾತ್ರವಿಲ್ಲ",
+"ಕೇವಲ ಪರೀಕ್ಷೆ ಬರೆಯುವವನು"
+],
+a:1
+},
+
+{
+q:"ಚರ್ಚಾ ವಿಧಾನದಲ್ಲಿ ಮುಖ್ಯವಾಗಿ ಏನಾಗುತ್ತದೆ?",
+o:[
+"ವಿದ್ಯಾರ್ಥಿಗಳು ಅಭಿಪ್ರಾಯ ಹಂಚಿಕೊಳ್ಳುತ್ತಾರೆ",
+"ಯಾರೂ ಮಾತನಾಡುವುದಿಲ್ಲ",
+"ಕೇವಲ ಪರೀಕ್ಷೆ ನಡೆಯುತ್ತದೆ",
+"ಕೇವಲ ಶಿಕ್ಷಕರು ಬರೆಯುತ್ತಾರೆ"
+],
+a:0
+},
+
+{
+q:"ಚಟುವಟಿಕೆ ಆಧಾರಿತ ಕಲಿಕೆಯ ಮುಖ್ಯ ಲಕ್ಷಣ ಯಾವುದು?",
+o:[
+"ಅನುಭವ ಮತ್ತು ಕಾರ್ಯದ ಮೂಲಕ ಕಲಿಕೆ",
+"ಕೇವಲ ಪಠ್ಯಪುಸ್ತಕ ಓದುವುದು",
+"ಕೇವಲ ಉಪನ್ಯಾಸ ಕೇಳುವುದು",
+"ಕೇವಲ ಪರೀಕ್ಷೆ ಬರೆಯುವುದು"
+],
+a:0
+},
+
+{
+q:"ಸಹಕಾರಿ ಕಲಿಕೆ ಎಂದರೆ ಏನು?",
+o:[
+"ವಿದ್ಯಾರ್ಥಿಗಳು ಒಬ್ಬರೇ ಕಲಿಯುವುದು",
+"ವಿದ್ಯಾರ್ಥಿಗಳು ಗುಂಪಿನಲ್ಲಿ ಪರಸ್ಪರ ಸಹಕರಿಸಿ ಕಲಿಯುವುದು",
+"ಶಿಕ್ಷಕರು ಮಾತ್ರ ಕಲಿಯುವುದು",
+"ಕೇವಲ ಪರೀಕ್ಷೆ ನಡೆಸುವುದು"
+],
+a:1
+},
+
+{
+q:"ಗುಂಪು ಚಟುವಟಿಕೆ ಎಂದರೆ ಏನು?",
+o:[
+"ಸಾಮಾನ್ಯ ಕಲಿಕಾ ಗುರಿಗಾಗಿ ವಿದ್ಯಾರ್ಥಿಗಳು ಗುಂಪಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುವುದು",
+"ಕೇವಲ ಒಬ್ಬ ವಿದ್ಯಾರ್ಥಿ ಕೆಲಸ ಮಾಡುವುದು",
+"ಶಿಕ್ಷಕರು ಮಾತ್ರ ಕೆಲಸ ಮಾಡುವುದು",
+"ಯಾವುದೇ ಗುರಿಯಿಲ್ಲದ ಚಟುವಟಿಕೆ"
+],
+a:0
+},
+
+{
+q:"ಗುಂಪು ಚಟುವಟಿಕೆ ಆರಂಭಿಸುವ ಮೊದಲು ಯಾವುದು ಸ್ಪಷ್ಟವಾಗಿರಬೇಕು?",
+o:[
+"ಕಲಿಕಾ ಗುರಿ",
+"ಯಾರೂ ತಿಳಿಯಬಾರದು",
+"ಕೇವಲ ಶಿಕ್ಷಕರಿಗೆ ಮಾತ್ರ ತಿಳಿದಿರಬೇಕು",
+"ಯಾವುದೂ ಅಗತ್ಯವಿಲ್ಲ"
+],
+a:0
+},
+
+{
+q:"ಗುಂಪು ಚಟುವಟಿಕೆಯಲ್ಲಿ ಪಾತ್ರ ಹಂಚಿಕೆಯ ಪ್ರಯೋಜನವೇನು?",
+o:[
+"ಜವಾಬ್ದಾರಿಗಳನ್ನು ಸ್ಪಷ್ಟಪಡಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ",
+"ಗೊಂದಲ ಹೆಚ್ಚಿಸುತ್ತದೆ",
+"ಚಟುವಟಿಕೆ ನಿಲ್ಲಿಸುತ್ತದೆ",
+"ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಬೇರ್ಪಡಿಸುತ್ತದೆ"
+],
+a:0
+},
+
+{
+q:"ಗುಂಪಿನ ಫಲಿತಾಂಶವನ್ನು ತರಗತಿಯ ಮುಂದೆ ವಿವರಿಸುವ ವ್ಯಕ್ತಿಯ ಪಾತ್ರ ಯಾವುದು?",
+o:[
+"ಸಮಯ ಪಾಲಕ",
+"ಪ್ರಸ್ತುತಪಡಿಸುವವರು",
+"ಲೇಖಕ",
+"ವೀಕ್ಷಕ"
+],
+a:1
+},
+
+{
+q:"ಗುಂಪು ಚಟುವಟಿಕೆಯಲ್ಲಿ ಸಮಯವನ್ನು ಗಮನಿಸುವವರನ್ನು ಏನೆಂದು ಕರೆಯಬಹುದು?",
+o:[
+"ಲೇಖಕ",
+"ಸಮಯ ಪಾಲಕ",
+"ಪ್ರಸ್ತುತಪಡಿಸುವವರು",
+"ಶ್ರೋತೃ"
+],
+a:1
+},
+
+{
+q:"ಗುಂಪು ಚಟುವಟಿಕೆಯಲ್ಲಿ ಮುಖ್ಯ ಅಂಶಗಳನ್ನು ದಾಖಲಿಸುವವರ ಪಾತ್ರ ಯಾವುದು?",
+o:[
+"ಲೇಖಕ",
+"ಸಂಯೋಜಕ",
+"ಸಮಯ ಪಾಲಕ",
+"ಪ್ರಸ್ತುತಪಡಿಸುವವರು"
+],
+a:0
+},
+
+{
+q:"ತರಗತಿ ನಿರ್ವಹಣೆಯಲ್ಲಿ ಶಿಕ್ಷಕರ ಉತ್ತಮ ಪಾತ್ರ ಯಾವುದು?",
+o:[
+"ಕೇವಲ ನಿಯಂತ್ರಕ",
+"ಮಾರ್ಗದರ್ಶಕ ಮತ್ತು ಕಲಿಕಾ ವಾತಾವರಣದ ಸಂಘಟಕ",
+"ಕೇವಲ ಪರೀಕ್ಷಕ",
+"ಕೇವಲ ವೀಕ್ಷಕ"
+],
+a:1
+},
+
+{
+q:"ವಿದ್ಯಾರ್ಥಿಗಳೊಂದಿಗೆ ಶಿಕ್ಷಕರ ಸಂವಹನ ಹೇಗಿರಬೇಕು?",
+o:[
+"ಅವಮಾನಕರ",
+"ಗೌರವಯುತ",
+"ಭಯ ಹುಟ್ಟಿಸುವ",
+"ಪಕ್ಷಪಾತದ"
+],
+a:1
+},
+
+{
+q:"ತರಗತಿಯಲ್ಲಿ ಧನಾತ್ಮಕ ವಾತಾವರಣ ನಿರ್ಮಿಸಲು ಯಾವುದು ಮುಖ್ಯ?",
+o:[
+"ಗೌರವ ಮತ್ತು ಬೆಂಬಲ",
+"ಭಯ",
+"ಅವಮಾನ",
+"ನಿರಂತರ ಶಿಕ್ಷೆ"
+],
+a:0
+},
+
+{
+q:"ವಿದ್ಯಾರ್ಥಿಗಳ ಅಪೇಕ್ಷಿತ ನಡವಳಿಕೆಯನ್ನು ಶಿಕ್ಷಕರು ಹೇಗೆ ನಿರ್ವಹಿಸಬಹುದು?",
+o:[
+"ಗುರುತಿಸಿ ಪ್ರೋತ್ಸಾಹಿಸುವ ಮೂಲಕ",
+"ನಿರ್ಲಕ್ಷಿಸುವ ಮೂಲಕ",
+"ಅವಮಾನಿಸುವ ಮೂಲಕ",
+"ಯಾವಾಗಲೂ ಶಿಕ್ಷಿಸುವ ಮೂಲಕ"
+],
+a:0
+},
+
+{
+q:"ತರಗತಿಯಲ್ಲಿ ಸಮಯದ ಪರಿಣಾಮಕಾರಿ ಬಳಕೆ ಯಾವುದಕ್ಕೆ ಸಹಾಯಕ?",
+o:[
+"ಕಲಿಕಾ ಸಮಯವನ್ನು ಉತ್ತಮವಾಗಿ ಬಳಸಲು",
+"ಗೊಂದಲ ಹೆಚ್ಚಿಸಲು",
+"ಕಲಿಕೆ ನಿಲ್ಲಿಸಲು",
+"ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಬೇಸರಗೊಳಿಸಲು"
+],
+a:0
+},
+
+{
+q:"ತರಗತಿಯ ನಿಯಮಗಳು ಯಾರಿಗೆ ಅನ್ವಯಿಸಬೇಕು?",
+o:[
+"ಕೆಲವು ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮಾತ್ರ",
+"ಎಲ್ಲಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ನ್ಯಾಯಯುತವಾಗಿ",
+"ಯಾರಿಗೂ ಅಲ್ಲ",
+"ಶಿಕ್ಷಕರಿಗೆ ಮಾತ್ರ"
+],
+a:1
+},
+
+{
+q:"ಶಿಕ್ಷಕರು ವಿದ್ಯಾರ್ಥಿಯ ತಪ್ಪನ್ನು ಹೇಗೆ ನಿರ್ವಹಿಸುವುದು ಹೆಚ್ಚು ಸೂಕ್ತ?",
+o:[
+"ವಿದ್ಯಾರ್ಥಿಯನ್ನು ಸಾರ್ವಜನಿಕವಾಗಿ ಅವಮಾನಿಸುವುದು",
+"ನಡವಳಿಕೆಯ ಬಗ್ಗೆ ಸೂಕ್ತ ಮಾರ್ಗದರ್ಶನ ನೀಡುವುದು",
+"ಎಲ್ಲಾ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಶಿಕ್ಷಿಸುವುದು",
+"ವಿದ್ಯಾರ್ಥಿಯನ್ನು ನಿರ್ಲಕ್ಷಿಸುವುದು"
+],
+a:1
+},
+
+{
+q:"ಗುಂಪು ಚಟುವಟಿಕೆಯ ನಂತರ ಏನು ಮಾಡುವುದು ಉಪಯುಕ್ತ?",
+o:[
+"ಕಲಿಕೆಯನ್ನು ಪರಿಶೀಲಿಸುವುದು ಮತ್ತು ಪ್ರತಿಕ್ರಿಯೆ ಪಡೆಯುವುದು",
+"ತಕ್ಷಣ ತರಗತಿ ಮುಗಿಸುವುದು",
+"ಯಾವುದೇ ಚರ್ಚೆ ಮಾಡದಿರುವುದು",
+"ಗುಂಪುಗಳನ್ನು ಶಿಕ್ಷಿಸುವುದು"
+],
+a:0
+},
+
+{
+q:"ಬೋಧನಾ ವಿಧಾನದಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಗಳ ಸಕ್ರಿಯ ಭಾಗವಹಿಸುವಿಕೆ ಏಕೆ ಮುಖ್ಯ?",
+o:[
+"ಕಲಿಕಾ ಅನುಭವವನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲು",
+"ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಮೌನವಾಗಿಡಲು",
+"ತರಗತಿ ಸಮಯ ಕಡಿಮೆ ಮಾಡಲು",
+"ಶಿಕ್ಷಕರ ಕೆಲಸ ಮಾತ್ರ ಹೆಚ್ಚಿಸಲು"
+],
+a:0
+},
+
+{
+q:"ವಿದ್ಯಾರ್ಥಿಗಳ ವೈಯಕ್ತಿಕ ವ್ಯತ್ಯಾಸಗಳನ್ನು ಪರಿಗಣಿಸುವುದು ಯಾವ ಕಾರಣಕ್ಕೆ ಮುಖ್ಯ?",
+o:[
+"ವಿದ್ಯಾರ್ಥಿಗಳ ಕಲಿಕಾ ಅಗತ್ಯಗಳು ವಿಭಿನ್ನವಾಗಿರಬಹುದು",
+"ಎಲ್ಲರೂ ಒಂದೇ ರೀತಿಯವರು",
+"ಅದು ಕಲಿಕೆಗೆ ಸಂಬಂಧವಿಲ್ಲ",
+"ಕೇವಲ ಪರೀಕ್ಷೆಗಾಗಿ"
+],
+a:0
+},
+
+{
+q:"ಪರಿಣಾಮಕಾರಿ ತರಗತಿ ನಿರ್ವಹಣೆಗೆ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಹೆಚ್ಚು ಸೂಕ್ತ?",
+o:[
+"ಸ್ಪಷ್ಟ ನಿಯಮ + ಧನಾತ್ಮಕ ಪ್ರೋತ್ಸಾಹ + ಉತ್ತಮ ಸಂವಹನ",
+"ಭಯ + ಅವಮಾನ + ನಿರಂತರ ಶಿಕ್ಷೆ",
+"ಅಸ್ಪಷ್ಟ ನಿಯಮ + ಪಕ್ಷಪಾತ",
+"ಯಾವುದೇ ನಿಯಮವಿಲ್ಲದ ತರಗತಿ"
+],
+a:0
+},
+
+{
+q:"ಗುಂಪು ಚಟುವಟಿಕೆಯ ಯಶಸ್ಸಿಗೆ ಯಾವ ಸಂಯೋಜನೆ ಹೆಚ್ಚು ಸೂಕ್ತ?",
+o:[
+"ಸ್ಪಷ್ಟ ಗುರಿ, ಪಾತ್ರ, ಸಮಯ ಮತ್ತು ಮಾರ್ಗದರ್ಶನ",
+"ಯಾವುದೇ ಗುರಿಯಿಲ್ಲದೆ ಕೆಲಸ",
+"ಯಾವುದೇ ಸಮಯ ಮಿತಿ ಇಲ್ಲ",
+"ಕೇವಲ ಒಬ್ಬ ವಿದ್ಯಾರ್ಥಿಯ ಕೆಲಸ"
+],
+a:0
+}
+
+];
+
+
+/* DISPLAY MCQs */
+
+const container =
+document.getElementById('mcq-container');
+
+questions.forEach((item,index)=>{
+
+  const div =
+  document.createElement('div');
+
+  div.className='mcq';
+
+  const optionsHtml =
+  item.o.map(opt=>`<li>${opt}</li>`).join('');
+
+  div.innerHTML=`
+
+    <p class="q">
+      ${index+1}. ${item.q}
+    </p>
+
+    <ol>
+      ${optionsHtml}
+    </ol>
+
+    <details class="ans">
+
+      <summary>
+        ಉತ್ತರ ನೋಡಿ
+      </summary>
+
+      <div class="ans-body">
+
+        ಸರಿಯಾದ ಉತ್ತರ:
+        ${String.fromCharCode(65+item.a)})
+        ${item.o[item.a]}
+
+      </div>
+
+    </details>
+
+  `;
+
+  container.appendChild(div);
+
+});
+
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <!-- ಇದು ಮೊಬೈಲ್‌ನಲ್ಲಿಯೂ ಡೆಸ್ಕ್‌ಟಾಪ್ ವ್ಯೂ ಬರುವುದನ್ನು ಖಚಿತಪಡಿಸುತ್ತದೆ -->
+    <meta name="viewport" content="width=1200, initial-scale=1.0">
+    <title>ನಿಮ್ಮ ಪೇಜ್ ಶೀರ್ಷಿಕೆ</title>
+</head>
+
+
+
+
+
+
+
+
+
+
+
+<style>
+@media print{
+  .no-print{
+    display:none !important;
+  }
+}
+</style>
+
+<div class="no-print" style="text-align:center;margin:15px 0;">
+  <a href="https://bilingualmediumschools.blogspot.com/2026/04/home-page.html"
+     target="_blank"
+     style="display:inline-block;
+            background:#1565c0;
+            color:#fff;
+            text-decoration:none;
+            padding:10px 18px;
+            border-radius:8px;
+            font-weight:bold;
+            font-size:16px;">
+<br> ರಚನೆ: ಮನೋಹರ್ ಆರ್‌ ಕೆ.ಜಿ.ಎಫ್<br>
+    🌐 School Resource Centre – Click Here to Visit
+  </a>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
